@@ -1,1 +1,1 @@
-Welcome to the pill-dispenser-faceend wiki!
+Table of contents
