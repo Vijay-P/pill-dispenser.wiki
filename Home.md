@@ -16,6 +16,7 @@ It wasn't an easy journey but we've learned a lot in the process, especially the
 |[Circuitry](https://github.com/Vijay-P/pill-dispenser/wiki/4.-Circuitry)|
 |[Code](https://github.com/Vijay-P/pill-dispenser/wiki/5.-Code)|
 |[Demo](https://github.com/Vijay-P/pill-dispenser/wiki/6.-Demo)|
+|[Learnings](https://github.com/Vijay-P/pill-dispenser/wiki/7.-Learnings)|
 
 <br />
 <br />
