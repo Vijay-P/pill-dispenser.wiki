@@ -1,1 +1,7 @@
 Welcome to the pill-dispenser wiki!
+<br />
+<br />
+This is the documentation of our journey to produce a consumer-grade, coffee-maker sized, pill dispenser that's controlled by a web app. 
+<br />
+<br />
+It wasn't an easy journey but we've learned a lot in the process, especially the number of iterations and expense in both time and money required to build a prototype that works. 
