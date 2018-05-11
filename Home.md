@@ -7,6 +7,7 @@ This is the documentation of our journey to produce a consumer-grade, coffee-mak
 It wasn't an easy journey but we've learned a lot in the process, especially the number of iterations and expense in both time and money required to build a prototype that works. 
 <br />
 <br />
+
 | Contents      |
 | - |
 |[Introduction](https://github.com/Vijay-P/pill-dispenser/wiki/1.-Introduction)|
@@ -15,6 +16,7 @@ It wasn't an easy journey but we've learned a lot in the process, especially the
 |[Circuitry](https://github.com/Vijay-P/pill-dispenser/wiki/4.-Circuitry)|
 |[Code](https://github.com/Vijay-P/pill-dispenser/wiki/5.-Code)|
 |[Demo](https://github.com/Vijay-P/pill-dispenser/wiki/6.-Demo)|
+
 <br />
 <br />
 <p align="center"><img src="https://github.com/Vijay-P/pill-dispenser/blob/master/images/pillar_logo.png"></p>
